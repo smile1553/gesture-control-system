@@ -1,0 +1,28 @@
+# Visual Studio / Rider
+*.csproj
+*.sln
+*.user
+*.suo
+*.tmp
+*.svd
+*.pdb
+*.mdb
+.idea/
+
+# OS cruft
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Editor settings
+.vscode/
+
+# Runtime output
+gesture_system_log.txt

@@ -1,0 +1,114 @@
+{
+  "system_confirmation": [
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "mouse_move": [
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "mouse_left_click": [
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "mouse_right_click": [
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "mouse_drag_start": [
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "timer_add_1min": [
+    0,
+    1,
+    0,
+    0,
+    0
+  ],
+  "timer_add_2min": [
+    0,
+    1,
+    1,
+    0,
+    0
+  ],
+  "timer_add_3min": [
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "timer_add_4min": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "timer_add_5min": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "timer_start": [
+    1,
+    1,
+    0,
+    0,
+    0
+  ],
+  "timer_pause": [
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "timer_reset": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "media_volume_up": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "media_volume_down": [
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "mode_switch": [
+    1,
+    1,
+    0,
+    0,
+    1
+  ]
+}

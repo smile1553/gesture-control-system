@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Gesto</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow {
+    background-image: url(back.jpg);
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="margin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <!-- 歡迎頁面 -->
+      <widget class="QWidget" name="welcomePage">
+       <layout class="QVBoxLayout" name="welcomeLayout">
+        <item>
+         <spacer name="verticalSpacer">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="logoLabel">
+          <property name="text">
+           <string>Gesto</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QLabel {
+    color: #ffffff;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+
+}</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="subtitleLabel">
+          <property name="text">
+           <string>From: SSKR</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QLabel {
+    color: #cccccc;
+    font-size: 30px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+
+}</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="verticalSpacer_2">
+          <property name="orientation">
+           <enum>Qt::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>40</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+      
+      <!-- 選擇模式頁面 -->
+    <widget class="QWidget" name="modePage">
+    <property name="styleSheet">
+    <string notr="true">QWidget#modePage {
+    background-image: url(background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    }</string>
+    </property>
+    <layout class="QVBoxLayout" name="modeLayout">
+    <item>
+    <widget class="QLabel" name="modeTitle">
+        <property name="alignment">
+        <set>Qt::AlignCenter</set>
+        </property>
+        <property name="styleSheet">
+        <string notr="true">QLabel {
+    color: #ffffff;
+    font-size: 80px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+    margin: 50px;
+    }</string>
+        </property>
+    </widget>
+    </item>
+    <item>
+    <layout class="QHBoxLayout" name="modeButtonLayout">
+        <item>
+        <spacer name="horizontalSpacer">
+        <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+        </property>
+        </spacer>
+        </item>
+        <item>
+        <widget class="QPushButton" name="presetModeBtn">
+        <property name="minimumSize">
+        <size>
+            <width>250</width>
+            <height>150</height>
+        </size>
+        </property>
+        <property name="text">
+        <string>預設模式</string>
+        </property>
+        <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: rgb(195, 132, 180);
+    color: rgb(50, 49, 49);
+    font-size: 30px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 255, 255);
+    }
+    QPushButton:hover {
+    background-color: rgb(175, 112, 160);
+    }</string>
+        </property>
+        </widget>
+        </item>
+        <item>
+        <spacer name="horizontalSpacer_2">
+        <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+        </property>
+        </spacer>
+        </item>
+        <item>
+        <widget class="QPushButton" name="customModeBtn">
+        <property name="minimumSize">
+        <size>
+            <width>250</width>
+            <height>150</height>
+        </size>
+        </property>
+        <property name="text">
+        <string>自訂模式</string>
+        </property>
+        <property name="styleSheet">
+        <string notr="true">QPushButton {
+    background-color: rgb(127, 170, 205);
+    color: rgb(50, 49, 49);
+    font-size: 30px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 255, 255);
+    }
+    QPushButton:hover {
+    background-color: rgb(107, 150, 185);
+    }</string>
+        </property>
+        </widget>
+        </item>
+        <item>
+        <spacer name="horizontalSpacer_3">
+        <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+        </property>
+        </spacer>
+        </item>
+    </layout>
+    </item>
+    <item>
+    <spacer name="verticalSpacer_3">
+        <property name="orientation">
+        <enum>Qt::Vertical</enum>
+        </property>
+    </spacer>
+    </item>
+    </layout>
+    </widget>
+      <!-- 主操作頁面 -->
+      <widget class="QWidget" name="mainPage">
+       <layout class="QHBoxLayout" name="mainLayout">
+        <item>
+         <!-- 左側攝像頭區域 -->
+         <widget class="QFrame" name="cameraFrame">
+          <property name="frameShape">
+           <enum>QFrame::Box</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame {
+    background-color:rgb(50, 49, 49);
+    border: 2px solid #444;
+    border-radius: 10px;
+}</string>
+          </property>
+          <layout class="QVBoxLayout" name="cameraLayout">
+           <item>
+            <widget class="QLabel" name="cameraLabel">
+             <property name="minimumSize">
+              <size>
+               <width>640</width>
+               <height>480</height>
+              </size>
+             </property>
+             <property name="text">
+              <string>鏡頭畫面</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QLabel {
+    background-color:rgb(37, 36, 36);
+    color: #666666;
+    font-size: 20px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <!-- 右側控制面板 -->
+         <widget class="QFrame" name="controlPanel">
+          <property name="minimumSize">
+           <size>
+            <width>400</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::Box</enum>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QFrame {
+    background-color:rgb(37, 36, 36);
+    border: 2px solid #444;
+    border-radius: 10px;
+}</string>
+          </property>
+          <layout class="QVBoxLayout" name="controlLayout">
+           <item>
+            <!-- 模式顯示 -->
+            <widget class="QLabel" name="currentModeLabel">
+             <property name="text">
+              <string>當前模式: Timer</string>
+             </property>
+             <property name="alignment">
+              <set>Qt::AlignCenter</set>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QLabel {
+    color: rgb(111, 154, 218);
+    font-size: 30px;
+    font-weight: bold;
+    padding: 20px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+    background-color: #2a2a2a;
+    border-radius: 5px;
+}</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <!-- 計時器顯示 -->
+            <widget class="QFrame" name="timerFrame">
+             <property name="styleSheet">
+              <string notr="true">QFrame {
+    background-color:rgb(37, 36, 36);
+    border-radius: 10px;
+    padding: 20px;
+}</string>
+             </property>
+             <layout class="QVBoxLayout" name="timerLayout">
+              <item>
+               <widget class="QLabel" name="timerTitleLabel">
+                <property name="text">
+                 <string>計時器</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLCDNumber" name="timerLCD">
+                <property name="minimumSize">
+                 <size>
+                  <width>0</width>
+                  <height>80</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLCDNumber {
+    background-color:rgb(37, 36, 36);
+    color:rgb(111, 154, 218);
+    border: 2px solidrgb(111, 154, 218);
+    border-radius: 5px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}</string>
+                </property>
+                <property name="digitCount">
+                 <number>5</number>
+                </property>
+                <property name="segmentStyle">
+                 <enum>QLCDNumber::Flat</enum>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="timerStatusLabel">
+                <property name="text">
+                 <string>狀態: 設定時間</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">QLabel {
+    color: #cccccc;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+
+}</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <!-- 手勢說明 -->
+            <widget class="QTextEdit" name="instructionText">
+             <property name="readOnly">
+              <bool>true</bool>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">QTextEdit {
+    background-color:rgb(37, 36, 36);
+    color: #cccccc;
+    font-size: 25px;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+    padding: 10px;
+}</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <!-- 控制按鈕 -->
+            <layout class="QHBoxLayout" name="buttonLayout">
+             <item>
+              <widget class="QPushButton" name="switchModeBtn">
+               <property name="text">
+                <string>切換模式</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color:rgb(122, 112, 160);
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}
+QPushButton:hover {
+    background-color: rgb(122, 112, 160);
+}</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="settingsBtn">
+               <property name="text">
+                <string>設定</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(143, 105, 159);
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}
+QPushButton:hover {
+    background-color:rgb(143, 105, 159);
+}</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="backBtn">
+               <property name="text">
+                <string>返回</string>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">QPushButton {
+    background-color: rgb(175, 112, 160);;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: "Segoe UI", "Microsoft YaHei", Tahoma, sans-serif;
+}
+QPushButton:hover {
+    background-color: rgb(175, 112, 160);90b;
+}</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
